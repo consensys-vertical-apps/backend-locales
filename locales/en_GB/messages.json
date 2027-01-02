@@ -145,10 +145,10 @@
 
   "pushNotificationMembershipFundLowTitle": {
     "message": "Your membership renews in $1 days",
-    "description": "$1 is the number of days until renewal."
+    "description": "$1 is the number of days until monthly or annual renewal."
   },
   "pushNotificationMembershipFundLowDescription": {
-    "message": "Your MetaMask Money balance is low, so your membership may lapse."
+    "message": "Your MetaMask Money balance is low. Add funds to keep your membership."
   },
   "pushNotificationMembershipRenewalFailedTitle": {
     "message": "Membership renewal failed"
