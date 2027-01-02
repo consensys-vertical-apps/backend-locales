@@ -179,28 +179,28 @@
 
   "pushNotificationMembershipFundLowTitle": {
     "message": "Your membership renews in $1 days",
-    "description": "$1 is the number of days until renewal."
+    "description": "$1 is the number of days until monthly or annual renewal."
   },
   "pushNotificationMembershipFundLowDescription": {
-    "message": "Your Money account balance is low, so your membership may lapse."
+    "message": "Your MetaMask Money balance is low. Add funds to keep your membership."
   },
   "pushNotificationMembershipRenewalFailedTitle": {
     "message": "Membership renewal failed"
   },
   "pushNotificationMembershipRenewalFailedDescription": {
-    "message": "Your Money account balance was too low. Add funds to restore membership."
+    "message": "Your MetaMask Money balance was too low. Add funds to restore membership."
   },
   "pushNotificationMembershipPaymentFailedTitle": {
     "message": "Membership payment overdue"
   },
   "pushNotificationMembershipPaymentFailedDescription": {
-    "message": "Move funds to your Money account to restore access."
+    "message": "Move funds to your MetaMask Money account to restore access."
   },
   "pushNotificationMembershipInactiveTitle": {
     "message": "Your membership is inactive"
   },
   "pushNotificationMembershipInactiveDescription": {
-    "message": "Add funds to your Money account to turn it back on."
+    "message": "Add funds to your MetaMask Money account to turn it back on."
   },
   "pushNotificationMembershipAnnualRenewNoticeTitle": {
     "message": "Your membership renews in $1 days",
@@ -214,14 +214,14 @@
     "description": "Title for the MetaMask mobile membership trial end soon push notification"
   },
   "pushNotificationMembershipTrialEndSoonDescription": {
-    "message": "We'll charge $1 to your Money account. Cancel anytime.",
+    "message": "We'll charge $1 to your MetaMask Money account. Cancel anytime.",
     "description": "$1 is the price of the membership, varies on the plan"
   },
   "pushNotificationMembershipTrialEndFundLowTitle": {
     "message": "Your free trial ends tomorrow"
   },
   "pushNotificationMembershipTrialEndFundLowDescription": {
-    "message": "Add funds to your Money account to keep Orange."
+    "message": "Add funds to your MetaMask Money account to keep Orange."
   },
   "pushNotificationMembershipAddFundsCta": {
     "message": "Add funds"
